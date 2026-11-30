@@ -58,13 +58,13 @@ Rust'ı her gün küçük adımlarla, kod yazarak öğrendiğim çalışma repos
 | 12 | Struct, method, `impl` | `structs` 2–3 | Sepet struct'ı ve metotları | ✅ |
 | 13 | Enum ve `match` | `enums` | Sipariş durumu (state) | ✅ |
 | 14 | `Option` | `options` | Ürün arama (bulunamazsa `None`) | ✅ |
-| 15 | **Mini proje 2** | `modules` | Sipariş durum takip sistemi | ⬜ |
+| 15 | **Mini proje 2** | `modules` | Sipariş durum takip sistemi | ✅ |
 
 ### Blok 3 — Flow control, döngüler, ileri pattern matching
 
 | Gün | Konu | Rustlings | Görev | Durum |
 |---|---|---|---|---|
-| 16 | `loop`/`while`/`for`, label, değerli `break` | `hashmaps` 1–2 | Stok bitene kadar satış simülasyonu | ⬜ |
+| 16 | `loop`/`while`/`for`, label, değerli `break` | `hashmaps` 1–2 | Stok bitene kadar satış simülasyonu | ✅ |
 | 17 | Guard, `@` binding, iç içe destructuring | `hashmaps` 3 + `quiz2` | Kampanya kuralı eşleştirici | ⬜ |
 
 ### Blok 4 — Error handling
