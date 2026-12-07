@@ -74,7 +74,7 @@ Rust'ı her gün küçük adımlarla, kod yazarak öğrendiğim çalışma repos
 | 18 | `Result`, parse, `match` ile hata | `error_handling` 1–3 | Kullanıcı girdisinden fiyat okuma | ✅ |
 | 19 | `?` operatörü, error propagation, `main`'de Result | `error_handling` 4–6 | Çok adımlı sipariş doğrulama | ✅ |
 | 20 | Custom error enum, error'lar için `From` | `conversions` 1–2 | Kendi hata tipin | ✅ |
-| 21 | **Mini proje 3** | `conversions` 3–5 | CSV satırı parser (bozuk satırı atla ve logla) | ⬜ |
+| 21 | **Mini proje 3** | `conversions` 3–5 | CSV satırı parser (bozuk satırı atla ve logla) | ✅ |
 
 ### Blok 5 — Collections
 
