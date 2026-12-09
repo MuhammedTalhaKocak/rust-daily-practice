@@ -81,8 +81,8 @@ Rust'ı her gün küçük adımlarla, kod yazarak öğrendiğim çalışma repos
 | Gün | Konu | Rustlings | Görev | Durum |
 |---|---|---|---|---|
 | 22 | Vec metotları (`retain`, `sort`, `dedup`…) | `generics` | Sepet temizleme ve sıralama | ✅ |
-| 23 | HashMap, entry API | `traits` 1–2 | Kategori bazlı satış sayımı | ⬜ |
-| 24 | **Mini proje 4** | `traits` 3–5 | Event type sayacı (view/cart/purchase) | ⬜ |
+| 23 | HashMap, entry API | `traits` 1–2 | Kategori bazlı satış sayımı | ✅ |
+| 24 | **Mini proje 4** | `traits` 3–5 | Event type sayacı (view/cart/purchase) | ✅ |
 
 ### Blok 6 — Traits ve Generics
 
