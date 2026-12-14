@@ -21,7 +21,9 @@ fn olay_oku(metin: &str) -> Result<OlayTipi, String> {
 }
 fn main() {
     let mut sayac = HashMap::<OlayTipi, u32>::new();
-    let olaylar = ["view", "cart", "view", "purchase", "view", "clik", "cart", ""];
+    let olaylar = [
+        "view", "cart", "view", "purchase", "view", "clik", "cart", "",
+    ];
     for olay in &olaylar {
         match olay_oku(olay) {
             Ok(tip) => {
