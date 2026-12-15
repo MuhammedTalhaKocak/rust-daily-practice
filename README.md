@@ -89,7 +89,7 @@ Rust'ı her gün küçük adımlarla, kod yazarak öğrendiğim çalışma repos
 | Gün | Konu | Rustlings | Görev | Durum |
 |---|---|---|---|---|
 | 25 | Trait tanımlama, default method | `quiz3` | Fiyatlandırılabilir ürünler | ✅ |
-| 26 | Generics, trait bounds | `lifetimes` | Generic en yüksek/en düşük fonksiyonu | ⬜ |
+| 26 | Generics, trait bounds | `lifetimes` | Generic en yüksek/en düşük fonksiyonu | ✅ |
 | 27 | Trait objects, `Box<dyn Trait>` | `tests` | Farklı ürün tiplerini tek listede tutma | ⬜ |
 | 28 | **Mini proje 5** | `iterators` 1–2 | İndirim kuralları motoru | ⬜ |
 
